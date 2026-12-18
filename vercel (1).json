@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "mkdir -p game && unzip -oq road-fury-part-01.zip -d game && unzip -oq road-fury-part-02.zip -d game && unzip -oq road-fury-part-03.zip -d game && cd game && npm ci --no-audit --no-fund",
+  "buildCommand": "cd game && npm run build",
+  "outputDirectory": "game/dist"
+}
